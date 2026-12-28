@@ -1,6 +1,6 @@
 # viral-genome-dotplot
 
-A lightweight, local-first Python toolkit for alignment-free viral genome comparison. Compares **phiX174** (`NC_001422.1`), **SARS-CoV-2** (`NC_045512.2`), and **SARS-CoV** (`NC_004718.3`) using exact *k*-mer dot plots, reverse-complement inversion detection, Chaos Game Representation (CGR), Jaccard similarity, and Mash distance.
+Compares **phiX174** (`NC_001422.1`), **SARS-CoV-2** (`NC_045512.2`), and **SARS-CoV** (`NC_004718.3`) using exact *k*-mer dot plots, reverse-complement inversion detection, Chaos Game Representation (CGR), Jaccard similarity, and Mash distance.
 
 ## Key Findings
 
