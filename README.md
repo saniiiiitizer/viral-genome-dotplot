@@ -38,7 +38,6 @@ Compares **phiX174** (`NC_001422.1`), **SARS-CoV-2** (`NC_045512.2`), and **SARS
 
 ## Installation & Usage
 
-### Local (Recommended)
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
