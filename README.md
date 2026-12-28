@@ -34,7 +34,6 @@ Compares **phiX174** (`NC_001422.1`), **SARS-CoV-2** (`NC_045512.2`), and **SARS
 * `tests/` — Unit tests (`test_core.py`), synthetic repeat/inversion & control checks (`sanity_checks.py`), and the 20×20 grid prototype (`prototype_tiny_grid.py`)
 * `data/` — Place downloaded NCBI FASTA files here
 * `results/` — Saved high-resolution dot plots (`dotplots/`) and CGR fractals (`cgr/`)
-* `notebooks/` — Optional standalone/Colab notebook
 
 ## Installation & Usage
 
